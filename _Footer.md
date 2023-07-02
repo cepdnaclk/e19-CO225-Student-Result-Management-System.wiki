@@ -26,6 +26,17 @@ In short, a result management system streamlines processes, promotes transparenc
 
 ***
 
+## Content
+
+1. 
+2. 
+3. 
+
+***
+
+## Team members
+
+1. 
 ## Features and Functionalities of User Interfaces
 
 - ### **Admin**
