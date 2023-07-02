@@ -21,6 +21,7 @@ A Student Result Management System for undergraduate students is important becau
 4. Helps students track their academic progress and plan accordingly.
 5. Facilitates objective performance evaluation and recognition.
 6. Generates data for institutional assessment and improvement.
+
 In short, a result management system streamlines processes, promotes transparency, and empowers students to track their progress and make informed decisions about their academic journey.
 
 ***
