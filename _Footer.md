@@ -13,10 +13,10 @@ Explore our wiki page for detailed information on ACHIEVO's features and impleme
 
 ## Features and Functionalities of User Interfaces
 
-### **Admin**
+### **<u>Admin</u>**
 
 <p align="center">
-  <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="650" height="400" /></p><br>
+  <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="550" height="400" /></p><br>
 
 **1. Course Registration**<br>
 The Admin role is responsible for registering courses within the system. This includes entering course details such as course code, name, credits, and coordinator information. The Admin can register courses for each batch or assign Student Field Administrators to register courses for specific fields within the batch.<br>
@@ -24,9 +24,17 @@ The Admin role is responsible for registering courses within the system. This in
 **2. Requesting Results**<br>
 The Admin has the authority to request the relevant Course Coordinator to upload the final grades for a particular course. This is done by sending a request through the application, providing a relevant link. The request prompts the Course Coordinator to upload the grades without the need for login or sign-up.<br>
 
-### **Course Coordinator**
+### **<u>Course Coordinator</u>**
+<p align="center">
+  <img src="https://github.com/sanhaz25/Test01/blob/main/Course%20Coordinator%20UI.png" width="800" height="400" /></p><br>
 
-### **Student**
+<b>1. Uploading Results</b><br>
+When the administrator sends a request to upload the final grades for a course, Course Coordinators can easily fulfill this task through the application without requiring login or sign-up. They navigate to the relevant course and input the grades or marks achieved by students. These uploaded results are considered official, and any grades manually entered by students will be replaced by the Coordinator's results.
+
+<b>2. Inquiry Checking</b><br>
+They have access to a system feature that allows them to view and respond to messages or inquiries sent by students. This functionality enables them to provide clarification, guidance, or support regarding course-related matters, grades, or any other related issues. By promptly addressing student inquiries, Course Coordinators ensure effective communication and foster a positive learning environment.
+
+### **<u>Student</u>**
 > Image of the UI<br>
 <p>
 <b>1. Entering Total Final Marks<b><br>
