@@ -36,7 +36,15 @@ In short, a result management system streamlines processes, promotes transparenc
 
 ## Team members
 
-1. 
+1. Jaliya Kumarasiri       - E/19/210
+2. Sandamini Madhurasinghe - E/19/224
+3. Sayumi Muthukumarana    - E/19/249
+4. Tharudi Theekshani      - E/19/278
+5. Fahman                  - E/19/105
+6. Faseeh                  - E/19/106
+7. Hamshica Mohanathas     - E/19/244
+8. Musthak                 - E/19/247
+
 
 ***
 
