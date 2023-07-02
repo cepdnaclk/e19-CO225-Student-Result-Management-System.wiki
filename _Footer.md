@@ -11,11 +11,18 @@ Explore our wiki page for detailed information on ACHIEVO's features and impleme
 
 ***
 
-## Features and Functionalities
+## Features and Functionalities of User Interfaces
+
 ### **Admin**
 
 <p align="center">
   <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="650" height="400" />
 
 <br>**1. Course Registration**<br>
+
 <br>**2. Requesting Results**<br>
+
+<br>
+### **Course Coordinator**
+
+### **Student**
