@@ -19,9 +19,24 @@ Explore our wiki page for detailed information on ACHIEVO's features and impleme
   <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="650" height="400" /></p><br>
 
 **1. Course Registration**<br>
+The Admin role is responsible for registering courses within the system. This includes entering course details such as course code, name, credits, and coordinator information. The Admin can register courses for each batch or assign Student Field Administrators to register courses for specific fields within the batch.<br>
 
-**2. Requesting Results**
+**2. Requesting Results**<br>
+The Admin has the authority to request the relevant Course Coordinator to upload the final grades for a particular course. This is done by sending a request through the application, providing a relevant link. The request prompts the Course Coordinator to upload the grades without the need for login or sign-up.<br>
 
 ### **Course Coordinator**
 
 ### **Student**
+> Image of the UI<br>
+<p>
+<b>1. Entering Total Final Marks<b><br>
+In cases where the Course Coordinator has not uploaded the results for a course, students have the ability to enter their own total final confirmed marks or grades through the application. These marks will be saved and considered as results in the "open state". Students cannot see other students' grades to maintain privacy.</p>
+
+**2. Calculating Current GPA**<br>
+Students can calculate their current Grade Point Average (GPA) using the application. This feature allows them to track their academic progress and evaluate their performance over time.
+
+**3. Calculating Necessary Grades**<br>
+The system provides the functionality to calculate the necessary grades required for each semester in order for students to achieve their expected GPA in upcoming semesters. Students can enter their desired GPA, and the system will calculate the grades needed to reach that target.
+
+**4. Continuous Assessment and Exam Marks** <br>
+When continuous assessment marks (quizzes, assignments, projects) are entered for a particular course, students can access the calculated required exam marks needed to achieve their expected grade in that course. The system takes into account the confirmed marks entered by the students.
