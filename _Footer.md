@@ -34,20 +34,6 @@ In short, a result management system streamlines processes, promotes transparenc
 
 ***
 
-## Team members
-
-1. E/19/210 - Jaliya Kumarasiri 
-2. E/19/224 - Sandamini Madhurasinghe
-3. E/19/249 - Sayumi Muthukumarana
-4. E/19/278 - Tharudi Perera
-5. E/19/105 - Fahman
-6. E/19/106 - Faseeh
-7. E/19/244 - Hamshica Mohanathas
-8. E/19/247 - Musthak
-
-
-***
-
 ## Features and Functionalities of User Interfaces
 
 - ### **Admin**
