@@ -16,13 +16,12 @@ Explore our wiki page for detailed information on ACHIEVO's features and impleme
 ### **Admin**
 
 <p align="center">
-  <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="650" height="400" />
+  <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="650" height="400" /></p><br>
 
-<br>**1. Course Registration**<br>
+**1. Course Registration**<br>
 
-<br>**2. Requesting Results**<br>
+**2. Requesting Results**
 
-<br>
 ### **Course Coordinator**
 
 ### **Student**
