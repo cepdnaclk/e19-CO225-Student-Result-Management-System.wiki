@@ -11,6 +11,18 @@ Explore our wiki page for detailed information on ACHIEVO's features and impleme
 
 ***
 
+## A Student Result Management System for undergraduate students is important because it:
+
+1. Efficiently manages student results and reduces paperwork.
+2. Provides transparency and easy access to grades and academic records.
+3. Enables timely feedback and analysis for students.
+4. Helps students track their academic progress and plan accordingly.
+5. Facilitates objective performance evaluation and recognition.
+6. Generates data for institutional assessment and improvement.
+In short, a result management system streamlines processes, promotes transparency, and empowers students to track their progress and make informed decisions about their academic journey.
+
+***
+
 ## Features and Functionalities of User Interfaces
 
 - ### **Admin**
