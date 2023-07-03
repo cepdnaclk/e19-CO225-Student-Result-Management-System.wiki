@@ -41,6 +41,8 @@ In short, a result management system streamlines processes, promotes transparenc
 <p align="center">
   <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="550" height="400" /></p><br>
 
+The course coordinator's side mainly consists of three categories. "Inquiries" displays all the inquiries received by students and administrators. "Results" showcases the selected results, and it allows the course coordinator to upload the corresponding result files. The "Profile" section provides details about the course coordinator and enables them to edit this information.<br>
+
 1. **Course Registration**<br>
 The Admin role is responsible for registering courses within the system. This includes entering course details such as course code, name, credits, and coordinator information. The Admin can register courses for each batch or assign Student Field Administrators to register courses for specific fields within the batch.<br>
 
