@@ -1,5 +1,3 @@
-
-- ### **Course Coordinator**
 <p align="center">
   <img src="https://github.com/sanhaz25/Test01/blob/main/Course%20Coordinator%20UI.png" width="800" height="400" /></p><br>
 
