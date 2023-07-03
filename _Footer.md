@@ -53,6 +53,8 @@ The Admin has the authority to request the relevant Course Coordinator to upload
 <p align="center">
   <img src="https://github.com/sanhaz25/Test01/blob/main/Course%20Coordinator%20UI.png" width="800" height="400" /></p><br>
 
+The admin side primarily consists of four categories. There is the "Admin's Profile" section, which provides information about the admin. There are the "Inquiries" received by the course coordinator, which are accessible to the admin. Additionally, the "Course Registration" category allows the admin to obtain results for course registrations. The admin has the capability to register and save new courses as well. Furthermore, the admin can request results, save them, and send them to the course coordinator. This message will be sent to the course coordinator's inquiries section. Subsequently, the course coordinator can upload the results and respond to the admin.
+
 1. **Uploading Results**<br>
 When the administrator sends a request to upload the final grades for a course, Course Coordinators can easily fulfill this task through the application without requiring login or sign-up. They navigate to the relevant course and input the grades or marks achieved by students. These uploaded results are considered official, and any grades manually entered by students will be replaced by the Coordinator's results.
 
