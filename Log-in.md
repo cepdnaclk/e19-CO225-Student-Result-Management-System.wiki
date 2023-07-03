@@ -1,6 +1,6 @@
 ***
 <p align="center">
-  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Login.jpg" width="280" height="550" /></p><br>
+  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Login.jpg" width="250" height="500" /></p><br>
 
 ***
 
