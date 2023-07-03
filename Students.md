@@ -18,15 +18,15 @@ Clicking on the "Personal Info" section redirects the user to the `personalInfoA
 
 ### GPA Tracker
 The "GPA Tracker" section provides a link to the `gpaCalculatorActivity`, which allows students to calculate and track their Grade Point Average (GPA). This feature assists students in monitoring their academic performance and understanding their overall progress.
+In the GPA Tracker, students can input their expected GPA and the desired target GPA. The system will calculate the required GPA for the remaining courses to achieve the target GPA. This feature helps students set goals and plan their academic performance effectively.
 
 ### Add Grades
-Clicking on the "Add Grades" section redirects the user to the `AddGradesActivity`, where they can input and submit grades for their courses. This feature enables students to conveniently update their grades in the system and keep track of their academic achievements.
+Clicking on the "Add Grades" section redirects the user to the `AddGradesActivity`, where they can input their expected grades for each course. Students can update their expected grades based on their own assessment. However, the course coordinator has the authority to upload the final grades, which may differ from the expected grades entered by the student. Any changes made by the course coordinator will override the expected grades entered by the student.
 
 ### Show Grades
 The "Show Grades" section redirects the user to the `ShowGradesActivity`, providing a comprehensive overview of the student's grades for different courses. This feature allows students to review their performance in individual subjects and assess their progress.
 
 ## Additional Information
 
-The `StudentHomeActivity` serves as a central hub for students, offering essential functionalities for managing their academic information within the Student Result Management System. It ensures a user-friendly experience and empowers students to stay informed and engaged in their educational journey.
-
+The `StudentHomeActivity` serves as a central hub for students, offering essential functionalities for managing their academic information within the Student Result Management System. It ensures a user-friendly experience and empowers students to stay informed and engaged in their educational journey. The integration of the target GPA calculation and the ability for course coordinators to upload grades add further flexibility and accuracy to the grading process.
 
