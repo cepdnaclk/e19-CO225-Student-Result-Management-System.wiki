@@ -13,7 +13,6 @@ The Admin has the authority to request the relevant Course Coordinator to upload
 - **Admin's Profile Page**<br>
 The Admin's Profile page in ACHIEVO serves as a dedicated space for the system administrator to manage their personal information and maintain an up-to-date profile. It provides essential details, including the administrator's full name, batch or academic year, and registration number. Additionally, the profile page allows the admin to upload and display a profile picture, enabling a personalized touch.<br>
 
-- **Inquiries**
-
+- **Inquiries**<br>
 ACHIEVO offers a robust inquiry functionality that enables the system administrator (admin) to initiate communication with course coordinators regarding the uploading of results. Through the dedicated inquiry feature, the admin can send specific messages and inquiries to the respective course coordinators, ensuring streamlined and transparent communication. These inquiries from the admin will appear within the Inquiry page of the course coordinator's user interface.
 Expanding the chat system would enable students to directly connect with their instructors and engage in academic discussions or seek assistance related to their results. Similarly, instructors can utilize the chat functionality to respond to student inquiries, provide guidance, and offer support.
