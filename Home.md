@@ -28,8 +28,10 @@ In short, a result management system streamlines processes, promotes transparenc
 
 ## Content
 
-1. 
-2. 
-3. 
+1. Admin UI
+2. Course Coordinator UI
+3. Students UI
+4. Log in
+5. Sign up
 
 ***
