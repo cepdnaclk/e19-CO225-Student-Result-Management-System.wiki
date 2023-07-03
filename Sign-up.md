@@ -8,7 +8,7 @@ The `SignupActivity` class handles the user registration functionality.
 The purpose of this class is to allow users to create an account by providing a username, password, and confirmation password. The class verifies the user's inputs, checks if the username is available, and creates a new user in the Firebase Authentication system.
 
 
-### the signup functionality:
+### The signup functionality:
    - Retrieve the entered username, password, and confirmation password when the `SignupBtn` is clicked.
    - Validate the inputs and display error messages if necessary.
    - Check if the email (username + "@eng.pdn.ac.lk") already exists in the database using a query on the `Student` child node.
