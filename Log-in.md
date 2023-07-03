@@ -1,5 +1,3 @@
-## loginActivity
-
 The `loginActivity` class handles the login functionality and redirects users to different home pages based on their role within the application.
 
 ### Purpose
