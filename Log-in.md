@@ -4,20 +4,7 @@ The `loginActivity` class handles the login functionality and redirects users to
 
 The purpose of this class is to authenticate users and navigate them to the appropriate home page based on their role.
 
-### Usage
-
-To use the `loginActivity` class, follow these steps:
-
-1. Declare the necessary UI components:
-   - `editTextUsername`: EditText field for the username input.
-   - `editTextPassword`: EditText field for the password input.
-   - `loginBtn`: Button to trigger the login process.
-   - `tvRedirect`: TextView to navigate to the signup activity.
-
-2. Initialize the FirebaseAuth object:
-   - `userAuth`: Instance of FirebaseAuth for user authentication.
-
-3. Implement the login functionality:
+### login functionality:
    - Retrieve the entered username and password when the `loginBtn` is clicked.
    - Validate the inputs and display error messages if necessary.
    - Authenticate the user using the `signInWithEmailAndPassword` method from `userAuth`.
@@ -26,10 +13,6 @@ To use the `loginActivity` class, follow these steps:
      - If the username starts with "cc", redirect to `CoordinatorHomeActivity`.
      - If the username starts with "a", redirect to `AdministratorHomeActivity`.
      - Otherwise, display an invalid username message.
-
-4. Implement the signup navigation:
-   - When the `tvRedirect` is clicked, navigate to the signup activity using an intent.
-
 
 ```java
 package com.example.student_result_management_system;
