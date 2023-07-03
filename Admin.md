@@ -16,3 +16,83 @@ The Admin's Profile page in ACHIEVO serves as a dedicated space for the system a
 - **Inquiries**<br>
 ACHIEVO offers a robust inquiry functionality that enables the system administrator (admin) to initiate communication with course coordinators regarding the uploading of results. Through the dedicated inquiry feature, the admin can send specific messages and inquiries to the respective course coordinators, ensuring streamlined and transparent communication. These inquiries from the admin will appear within the Inquiry page of the course coordinator's user interface.
 Expanding the chat system would enable students to directly connect with their instructors and engage in academic discussions or seek assistance related to their results. Similarly, instructors can utilize the chat functionality to respond to student inquiries, provide guidance, and offer support.
+
+### Additional Features
+- **Admin Inquiry Adapter**
+
+```java
+package com.example.myapplication;
+
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.recyclerview.widget.RecyclerView;
+
+import android.content.Context;
+import android.content.Intent;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+
+import java.util.List;
+
+public class AdminInquiryAdapter extends RecyclerView.Adapter<InquiryViewHolder> {
+
+    Context context;
+    List<Inquiry> inquiryList;
+
+    public AdminInquiryAdapter(Context context, List<Inquiry> inquiryList) {
+        this.context = context;
+        this.inquiryList = inquiryList;
+    }
+
+
+    @NonNull
+    @Override
+    public InquiryViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(context).inflate(R.layout.inquiry_view, parent, false);
+        InquiryViewHolder viewHolder = new InquiryViewHolder(view);
+
+        // Set the click listener for the card view
+        view.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                int position = viewHolder.getBindingAdapterPosition();
+                if (position != RecyclerView.NO_POSITION) {
+                    Inquiry inquiry = inquiryList.get(position);
+
+                    // Create an intent to open the InquiryDetailsActivity
+                    Intent intent = new Intent(context, AdminInquiryDetailActivity.class);
+                    intent.putExtra("sender", inquiry.getSender());
+                    intent.putExtra("title", inquiry.getTitle());
+                    intent.putExtra("body", inquiry.getBody());
+                    intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK); // Add this line
+
+                    // Start the activity
+                    context.startActivity(intent);
+                }
+            }
+        });
+
+        return viewHolder;
+    }
+
+
+    @Override
+    public void onBindViewHolder(@NonNull InquiryViewHolder holder, int position) {
+        holder.sender.setText(inquiryList.get(position).getSender());
+        holder.title.setText(inquiryList.get(position).getTitle());
+        holder.body.setText(inquiryList.get(position).getBody());
+
+    }
+
+    @Override
+    public int getItemCount() {
+        return inquiryList.size();
+    }
+
+    public void adminSetInquiryList(List<Inquiry> inquiryList) {
+        this.inquiryList = inquiryList;
+        notifyDataSetChanged();
+    }
+}
