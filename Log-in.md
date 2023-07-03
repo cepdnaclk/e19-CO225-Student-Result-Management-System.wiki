@@ -4,7 +4,7 @@ The `loginActivity` class handles the login functionality and redirects users to
 
 The purpose of this class is to authenticate users and navigate them to the appropriate home page based on their role.
 
-### login functionality:
+### Login functionality:
    - Retrieve the entered username and password when the `loginBtn` is clicked.
    - Validate the inputs and display error messages if necessary.
    - Authenticate the user using the `signInWithEmailAndPassword` method from `userAuth`.
