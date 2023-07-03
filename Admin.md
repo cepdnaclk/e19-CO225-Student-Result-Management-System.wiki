@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/sanhaz25/Test01/blob/main/Admin%20UI.png" width="550" height="400" /></p><br>
+  <img src="https://github.com/sanhaz25/Test01/blob/main/Screenshot%202023-07-02%20234831.png" width="300" height="600" /></p><br>
 
 ## Features and Functionalities 
 The admin side primarily consists of four categories. There is the "Admin's Profile" section, which provides information about the admin. There are the "Inquiries" received by the course coordinator, which are accessible to the admin. Additionally, the "Results" category allows the admin to obtain results for the courses which are already in. In the "Course Registration" the admin has the capability to register and save new courses as well. Furthermore, the admin can request results, save them, and send them to the course coordinator. This message will be sent to the course coordinator's inquiries section. Subsequently, the course coordinator can upload the results and respond to the admin.<br>
