@@ -1,15 +1,34 @@
 <p align="center">
-  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Student.jpg" width="320" height="600" /></p><br>
+  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Student.jpg" width="250" height="500" /></p><br>
 
-1. **Entering Total Final Marks**<br>
-In cases where the Course Coordinator has not uploaded the results for a course, students have the ability to enter their own total final confirmed marks or grades through the application. These marks will be saved and considered as results in the "open state". Students cannot see other students' grades to maintain privacy.
+# StudentHomeActivity
 
-1. **Calculating Current GPA**<br>
-Students can calculate their current Grade Point Average (GPA) using the application. This feature allows them to track their academic progress and evaluate their performance over time.
+The `StudentHomeActivity` is a crucial component of the Student Result Management System. It serves as the main screen for students, providing them with access to various features and functionalities.
 
-1. **Calculating Necessary Grades**<br>
-The system provides the functionality to calculate the necessary grades required for each semester in order for students to achieve their expected GPA in upcoming semesters. Students can enter their desired GPA, and the system will calculate the grades needed to reach that target.
+## Features
 
-1. **Continuous Assessment and Exam Marks** <br>
-When continuous assessment marks (quizzes, assignments, projects) are entered for a particular course, students can access the calculated required exam marks needed to achieve their expected grade in that course. The system takes into account the confirmed marks entered by the students.
+The `StudentHomeActivity` offers the following features:
+
+### Display Student Information
+The activity retrieves the student's registration number from SharedPreferences and displays it on the screen, allowing the student to easily identify their unique identifier within the system.
+
+### Logout
+By clicking the "Logout" button, the user is redirected to the login page (`loginActivity`), allowing them to securely log out from the system and protect their account.
+
+### Personal Information
+Clicking on the "Personal Info" section redirects the user to the `personalInfoActivity`, where they can view and edit their personal details. This feature enables students to keep their information up to date and make any necessary changes.
+
+### GPA Tracker
+The "GPA Tracker" section provides a link to the `gpaCalculatorActivity`, which allows students to calculate and track their Grade Point Average (GPA). This feature assists students in monitoring their academic performance and understanding their overall progress.
+
+### Add Grades
+Clicking on the "Add Grades" section redirects the user to the `AddGradesActivity`, where they can input and submit grades for their courses. This feature enables students to conveniently update their grades in the system and keep track of their academic achievements.
+
+### Show Grades
+The "Show Grades" section redirects the user to the `ShowGradesActivity`, providing a comprehensive overview of the student's grades for different courses. This feature allows students to review their performance in individual subjects and assess their progress.
+
+## Additional Information
+
+The `StudentHomeActivity` serves as a central hub for students, offering essential functionalities for managing their academic information within the Student Result Management System. It ensures a user-friendly experience and empowers students to stay informed and engaged in their educational journey.
+
 
