@@ -1,4 +1,5 @@
-> Image of the UI<br>
+<p align="center">
+  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Student.jpg" width="800" height="400" /></p><br>
 
 1. **Entering Total Final Marks**<br>
 In cases where the Course Coordinator has not uploaded the results for a course, students have the ability to enter their own total final confirmed marks or grades through the application. These marks will be saved and considered as results in the "open state". Students cannot see other students' grades to maintain privacy.
