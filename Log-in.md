@@ -1,7 +1,9 @@
 ***
 <p align="center">
   <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Login.jpg" width="320" height="600" /></p><br>
+
 ***
+
 The `loginActivity` class handles the login functionality and redirects users to different home pages based on their role within the application.
 
 ### Purpose
