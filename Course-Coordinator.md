@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/sanhaz25/Test01/blob/main/Course%20Coordinator%20UI.png" width="800" height="400" /></p><br>
+  <img src="https://github.com/sanhaz25/Test01/blob/main/Screenshot%202023-07-02%20234320.png" width="300" height="600" /></p><br>
 
 ## Features and Functionalities
 
