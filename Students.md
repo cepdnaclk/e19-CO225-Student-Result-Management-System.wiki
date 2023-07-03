@@ -1,8 +1,6 @@
 <p align="center">
   <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/Student.jpg" width="250" height="500" /></p><br>
 
-# StudentHomeActivity
-
 The `StudentHomeActivity` is a crucial component of the Student Result Management System. It serves as the main screen for students, providing them with access to various features and functionalities.
 
 ## Features
