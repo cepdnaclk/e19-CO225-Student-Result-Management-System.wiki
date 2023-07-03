@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/SignUp.jpg" width="800" height="400" /></p><br>
+  <img src="https://github.com/MohamedFahman/StudentResultSystem/blob/main/SignUp.jpg" width="320" height="600" /></p><br>
 
 The `SignupActivity` class handles the user registration functionality.
 
